@@ -1,0 +1,18 @@
+# Compiled Java bytecode
+*.class
+*.jar
+*.war
+*.ear
+
+# Build & IDE folders
+out/
+bin/
+build/
+.idea/
+.vscode/
+*.iml
+
+# OS & logs
+.DS_Store
+Thumbs.db
+hs_err_pid*
